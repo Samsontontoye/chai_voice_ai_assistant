@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # CHAI Voice
 
 **Offline-First Voice-Enabled Health Worker Assistant**
@@ -71,6 +70,3 @@ CHAI Voice is an experimental decision-support prototype. It is not a diagnostic
 
 Clinical knowledge sources must be validated before activation.
 =======
-# chai_voice_ai_assistant
-CHAI Voice AI Assistant is an AI-powered decision-support prototype designed to help frontline community health workers access trusted clinical guidance and operational intelligence in resource-constrained environments.
->>>>>>> a9a35a5daab0049a579b7a06646abfd16213dcc1
