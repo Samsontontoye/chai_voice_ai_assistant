@@ -69,4 +69,3 @@ PYTHONPATH=. pytest -v
 CHAI Voice is an experimental decision-support prototype. It is not a diagnostic system, does not replace qualified clinicians and must not be used to make independent patient-care decisions.
 
 #### Clinical knowledge sources must be validated before activation.
-=======
