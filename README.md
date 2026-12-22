@@ -1,10 +1,10 @@
-# CHAI Voice
+### CHAI Voice
 
 **Offline-First Voice-Enabled Health Worker Assistant**
 
 CHAI Voice is an AI-powered decision-support prototype designed to help frontline community health workers access trusted clinical guidance and operational intelligence in resource-constrained environments.
 
-## Core capabilities
+#### Core capabilities
 
 - **Clinical RAG:** Evidence-grounded answers from approved clinical guidelines.
 - **Voice AI:** Speech-to-text and text-to-speech.
@@ -14,7 +14,7 @@ CHAI Voice is an AI-powered decision-support prototype designed to help frontlin
 - **AI safety:** Clinical escalation, guardrails and evidence validation.
 - **Evaluation:** Retrieval quality, answer faithfulness, safety, latency and cost monitoring.
 
-## Architecture
+#### Architecture
 
 - Frontend: React, TypeScript and PWA.
 - Backend: Python and FastAPI.
@@ -27,15 +27,15 @@ CHAI Voice is an AI-powered decision-support prototype designed to help frontlin
 - Database: SQLite.
 - Deployment: Render.
 
-## Project status
+#### Project status
 
 Day 1: Application foundation and API integration.
 
 Clinical guidance and operational analytics are not yet activated.
 
-## Development setup
+### Development setup
 
-### Backend
+#### Backend
 
 ```bash
 cd backend
@@ -48,7 +48,7 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
-### Frontend
+#### Frontend
 
 ```bash
 cd frontend
@@ -57,14 +57,14 @@ npm install
 npm run dev
 ```
 
-### Tests
+#### Tests
 
 ```bash
 cd backend
 PYTHONPATH=. pytest -v
 ```
 
-## Safety statement
+#### Safety statement
 
 CHAI Voice is an experimental decision-support prototype. It is not a diagnostic system, does not replace qualified clinicians and must not be used to make independent patient-care decisions.
 
